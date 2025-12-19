@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather app</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="app-title">
+            <i class="fas fa-cloud-sun" style="color: #3498db;"></i>
+            Weather App
+        </h1>
+        
+        <div class="search-container">
+            <input type="text" id="city-input" placeholder="Enter city name">
+            <button id="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+        
+        <div class="unit-toggle">
+            <label>
+                <input type="radio" name="unit" id="unit-c" value="celsius" checked>
+                °C
+            </label>
+            <label>
+                <input type="radio" name="unit" id="unit-f" value="fahrenheit">
+                °F
+            </label>
+        </div>
+        
+        <div id="initial-msg" class="messages">
+            Enter a city name to see the weather
+        </div>
+        
+        <div id="loading" class="messages hidden">
+            Loading weather data...
+        </div>
+        
+        <div id="error-msg" class="messages hidden"></div>
+        
+        <div id="weather-card" class="weather-card hidden">
+            <h2 class="location" id="location">City Name</h2>
+            <p class="date-time" id="local-time">Date and Time</p>
+            <i class="weather-icon" id="weather-icon"></i>           
+             <div class="temperature" id="temperature">--°</div>
+            <p class="description" id="description">Weather description</p>
+            
+            <div class="weather-details">
+                <div class="detail-item">
+                    <i class="fas fa-temperature-half"></i>
+                    <div class="detail-label">Feels Like</div>
+                    <div class="detail-value" id="feels-like">--°</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-droplet"></i>
+                    <div class="detail-label">Humidity</div>
+                    <div class="detail-value" id="humidity">--%</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-wind"></i>
+                    <div class="detail-label">Wind Speed</div>
+                    <div class="detail-value" id="wind">-- m/s</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-gauge"></i>
+                    <div class="detail-label">Pressure</div>
+                    <div class="detail-value" id="pressure">-- hPa</div>
+                </div>
+                  <p class="last-updated" id="last-updated">Last updated: --</p>
+
+            </div>
+        </div>
+    
+    <footer class="app-footer">
+        <p>Weather data provided by OpenWeather</p>
+    </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
